@@ -40,7 +40,7 @@ gh workflow run ci.yml --repo Sottti/RollerCoasters --ref develop
 ```
 
 [Branch cleanup](.github/workflows/branch-cleanup.yml) is the one scheduled workflow
-(owner, 10 December 2026) and runs no CI: on Sunday at 03:52 Europe/Madrid, or by hand
+(owner, 10 December 2026) and runs no CI: on Sunday at 03:30 Europe/Madrid, or by hand
 on `develop` as a dry run by default, it calls the
 [shared branch cleanup](https://github.com/Sottti/.github/blob/develop/CONTRIBUTING.md#branch-cleanup),
 pinned by commit SHA, because cloud sessions cannot delete the branches they push.
