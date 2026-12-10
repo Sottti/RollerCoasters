@@ -45,7 +45,10 @@ on `develop` as a dry run by default, it calls the
 [shared branch cleanup](https://github.com/Sottti/.github/blob/develop/CONTRIBUTING.md#branch-cleanup),
 pinned by commit SHA, because cloud sessions cannot delete the branches they push.
 
-This is an owner-approved PR-CI exception for this public repository. Use
+This is an owner-approved PR-CI exception for this public repository. It covers
+only the pull requests that still exist: Dependabot's, and any the owner explicitly
+asks for. A day-to-day change pushed straight to `develop` gets no CI run; it relies
+on local checks and an independent review before the push. For pull requests, use
 `pull_request`, not privileged `pull_request_target`, comment commands or indirect
 caller chains. Inspect the actual `Build` and `JVM Tests` check results. Do not
 add required CI status gates or alter unrelated protection. Local verification,
@@ -68,8 +71,8 @@ Use the owner's existing GitHub Actions failure-email notifications. A failed
 job, skipped downstream job and runner/billing admission failure are different
 outcomes. Inspect run details and artifacts, fix the cause, then explicitly
 dispatch recovery if needed. Do not add automatic retry loops or paid services.
-Local and manual results apply to their tested revision and do not replace the
-actual PR checks.
+Local and manual results apply to their tested revision and do not replace a
+pull request's actual PR checks.
 
 Keep [shared defaults](https://github.com/Sottti/.github/blob/develop/branch-protection/README.md)
 aligned with this exception; other repositories retain their approved cadence.
