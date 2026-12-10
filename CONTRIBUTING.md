@@ -1,7 +1,7 @@
 # Contributing
 
 Use the [shared contribution and title guidance](https://github.com/Sottti/.github/blob/develop/CONTRIBUTING.md)
-and the matching [shared issue or pull request template](https://github.com/Sottti/.github/tree/develop/.github).
+and the matching [shared issue template](https://github.com/Sottti/.github/tree/develop/.github).
 The shared templates remain the source for GitHub submissions.
 
 ## Workflow
@@ -10,7 +10,8 @@ The shared templates remain the source for GitHub submissions.
 2. Keep changes small enough to review.
 3. Run the checks relevant to the change using JDK 21 and the checked-in Gradle wrapper. Also install
    JDK 17 for compilation, as described in the [setup requirements](README.md#requirements).
-4. Describe the resulting behavior, verification and any remaining limitations in the shared PR template.
+4. Describe the resulting behavior, verification and any remaining limitations in the commit message,
+   then push straight to `develop`. Never open a pull request.
 
 ## Local checks
 
