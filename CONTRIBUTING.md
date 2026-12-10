@@ -38,6 +38,12 @@ not cancel one another.
 gh workflow run ci.yml --repo Sottti/RollerCoasters --ref develop
 ```
 
+[Branch cleanup](.github/workflows/branch-cleanup.yml) is the one scheduled workflow
+(owner, 10 December 2026) and runs no CI: on Sunday at 03:52 Europe/Madrid, or by hand
+on `develop` as a dry run by default, it calls the
+[shared branch cleanup](https://github.com/Sottti/.github/blob/develop/CONTRIBUTING.md#branch-cleanup),
+pinned by commit SHA, because cloud sessions cannot delete the branches they push.
+
 This is an owner-approved PR-CI exception for this public repository. Use
 `pull_request`, not privileged `pull_request_target`, comment commands or indirect
 caller chains. Inspect the actual `Build` and `JVM Tests` check results. Do not

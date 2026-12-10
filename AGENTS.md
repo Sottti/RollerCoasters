@@ -39,7 +39,8 @@ including the one local peer review every pull request needs before it merges.
 
 Follow [CONTRIBUTING.md](CONTRIBUTING.md#pr-and-manual-verification-policy).
 Android CI runs on every PR and manual dispatch from `develop`; cancel
-superseded PR runs and use no CI cron, push or post-merge trigger. Dependabot
+superseded PR runs and use no CI cron, push or post-merge trigger; the weekly
+branch cleanup is not CI. Dependabot
 version updates run on the first day of each month at 03:17 Europe/Madrid. Keep local verification,
 independent review and actual PR checks, without adding required CI status gates
 or changing unrelated protections. This repository's PR-CI exception does not
