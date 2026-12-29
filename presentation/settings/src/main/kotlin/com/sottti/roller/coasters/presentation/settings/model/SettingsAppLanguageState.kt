@@ -58,7 +58,35 @@ internal data class EnglishGbLanguage(
 ) : AppLanguageUi
 
 @Immutable
+internal data class FrenchLanguage(
+    @StringRes override val text: Int,
+    override val icon: IconState,
+    override val selected: Boolean,
+) : AppLanguageUi
+
+@Immutable
 internal data class GalicianLanguage(
+    @StringRes override val text: Int,
+    override val icon: IconState,
+    override val selected: Boolean,
+) : AppLanguageUi
+
+@Immutable
+internal data class GermanLanguage(
+    @StringRes override val text: Int,
+    override val icon: IconState,
+    override val selected: Boolean,
+) : AppLanguageUi
+
+@Immutable
+internal data class ItalianLanguage(
+    @StringRes override val text: Int,
+    override val icon: IconState,
+    override val selected: Boolean,
+) : AppLanguageUi
+
+@Immutable
+internal data class PortuguesePortugalLanguage(
     @StringRes override val text: Int,
     override val icon: IconState,
     override val selected: Boolean,

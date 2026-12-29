@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="navigation_bar_item_label_about_me">À propos</string>
+    <string name="navigation_bar_item_label_explore">Explorer</string>
+    <string name="navigation_bar_item_label_favourites">Favoris</string>
+    <string name="navigation_bar_item_label_search">Rechercher</string>
+</resources>

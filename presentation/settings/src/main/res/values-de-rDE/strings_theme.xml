@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_headline">Design</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_picker_title">Design auswählen</string>
+    <string name="theme_supporting">Hell, dunkel oder System.</string>
+    <string name="theme_system">System</string>
+</resources>

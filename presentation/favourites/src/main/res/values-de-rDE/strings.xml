@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="top_bar_title">Favoriten</string>
+    <string name="pagination_error">Es konnten keine weiteren Favoriten geladen werden.</string>
+    <string name="pagination_error_retry">Erneut versuchen</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fixture_button_text">Text der Schaltfläche</string>
+    <string name="fixture_primary_text">Haupttext</string>
+    <string name="fixture_secondary_text">Nebentext</string>
+    <string name="fixture_title">Titel</string>
+</resources>

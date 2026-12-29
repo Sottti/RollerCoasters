@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fixture_button_text">Testo del pulsante</string>
+    <string name="fixture_primary_text">Testo principale</string>
+    <string name="fixture_secondary_text">Testo secondario</string>
+    <string name="fixture_title">Titolo</string>
+</resources>

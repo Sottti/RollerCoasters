@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="description_icon_account_circle">Sobre mim</string>
+    <string name="description_icon_android">Logótipo do Android</string>
+    <string name="description_icon_arrow_back">Seta para trás</string>
+    <string name="description_icon_arrow_drop_down">Seta para abrir a lista</string>
+    <string name="description_icon_arrow_drop_up">Seta para fechar a lista</string>
+    <string name="description_icon_brightness_auto">Brilho automático</string>
+    <string name="description_icon_brightness_high">Brilho alto</string>
+    <string name="description_icon_brightness_medium">Brilho médio</string>
+    <string name="description_icon_brightness_standard">Brilho normal</string>
+    <string name="description_icon_cancel">Cancelar</string>
+    <string name="description_icon_check">Selecionado</string>
+    <string name="description_icon_close">Fechar</string>
+    <string name="description_icon_dark_mode">Modo escuro</string>
+    <string name="description_icon_explore">Explorar</string>
+    <string name="description_icon_filter_list">Filtrar</string>
+    <string name="description_icon_hobbies">Passatempos</string>
+    <string name="description_icon_language">Idioma</string>
+    <string name="description_icon_language_english_gb">Inglês britânico</string>
+    <string name="description_icon_language_spanish">Língua espanhola</string>
+    <string name="description_icon_light_mode">Modo claro</string>
+    <string name="description_icon_logo_github">Logótipo do GitHub</string>
+    <string name="description_icon_logo_instagram">Logótipo do Instagram</string>
+    <string name="description_icon_logo_linked_in">Logótipo do LinkedIn</string>
+    <string name="description_icon_logo_medium">Logótipo do Medium</string>
+    <string name="description_icon_logo_stack_overflow">Logótipo do Stack Overflow</string>
+    <string name="description_icon_logo_x">Logótipo do X</string>
+    <string name="description_icon_palette">Paleta de cores</string>
+    <string name="description_icon_search">Pesquisar</string>
+    <string name="description_icon_settings">Definições</string>
+    <string name="description_icon_smartphone">Telemóvel</string>
+    <string name="description_icon_sort">Ordenar</string>
+    <string name="description_icon_star">Favoritos</string>
+    <string name="description_icon_straighten">Régua</string>
+    <string name="description_icon_translate">Idiomas</string>
+    <string name="description_icon_visibility">Visibilidade</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="distance_feet">%s pieds</string>
+    <plurals name="distance_meters">
+        <item quantity="one">%s mètre</item>
+        <item quantity="other">%s mètres</item>
+    </plurals>
+    <string name="g_force">%s g</string>
+    <plurals name="inversions">
+        <item quantity="one">%d inversion</item>
+        <item quantity="other">%d inversions</item>
+    </plurals>
+    <string name="max_vertical">%d°</string>
+    <string name="speed_kph">%s km/h</string>
+    <string name="speed_mph">%s mph</string>
+</resources>

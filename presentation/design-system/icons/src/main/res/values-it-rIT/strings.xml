@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="description_icon_account_circle">Su di me</string>
+    <string name="description_icon_android">Logo di Android</string>
+    <string name="description_icon_arrow_back">Freccia indietro</string>
+    <string name="description_icon_arrow_drop_down">Freccia per aprire l’elenco</string>
+    <string name="description_icon_arrow_drop_up">Freccia per chiudere l’elenco</string>
+    <string name="description_icon_brightness_auto">Luminosità automatica</string>
+    <string name="description_icon_brightness_high">Luminosità alta</string>
+    <string name="description_icon_brightness_medium">Luminosità media</string>
+    <string name="description_icon_brightness_standard">Luminosità standard</string>
+    <string name="description_icon_cancel">Annulla</string>
+    <string name="description_icon_check">Selezionato</string>
+    <string name="description_icon_close">Chiudi</string>
+    <string name="description_icon_dark_mode">Modalità scura</string>
+    <string name="description_icon_explore">Esplora</string>
+    <string name="description_icon_filter_list">Filtra</string>
+    <string name="description_icon_hobbies">Hobby</string>
+    <string name="description_icon_language">Lingua</string>
+    <string name="description_icon_language_english_gb">Inglese britannico</string>
+    <string name="description_icon_language_spanish">Lingua spagnola</string>
+    <string name="description_icon_light_mode">Modalità chiara</string>
+    <string name="description_icon_logo_github">Logo di GitHub</string>
+    <string name="description_icon_logo_instagram">Logo di Instagram</string>
+    <string name="description_icon_logo_linked_in">Logo di LinkedIn</string>
+    <string name="description_icon_logo_medium">Logo di Medium</string>
+    <string name="description_icon_logo_stack_overflow">Logo di Stack Overflow</string>
+    <string name="description_icon_logo_x">Logo di X</string>
+    <string name="description_icon_palette">Tavolozza dei colori</string>
+    <string name="description_icon_search">Cerca</string>
+    <string name="description_icon_settings">Impostazioni</string>
+    <string name="description_icon_smartphone">Smartphone</string>
+    <string name="description_icon_sort">Ordina</string>
+    <string name="description_icon_star">Preferiti</string>
+    <string name="description_icon_straighten">Righello</string>
+    <string name="description_icon_translate">Lingue</string>
+    <string name="description_icon_visibility">Visibilità</string>
+</resources>

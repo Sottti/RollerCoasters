@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_empty_primary_text">Rechercher</string>
+    <string name="search_empty_secondary_text">Commencez à saisir du texte pour voir les résultats</string>
+    <string name="search_hint">Rechercher…</string>
+</resources>

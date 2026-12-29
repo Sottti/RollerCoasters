@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_contrast_color_headline">Contraste de cor</string>
+    <string name="color_contrast_color_supporting">Quanto se destaca o conteúdo.</string>
+    <string name="color_contrast_high_contrast">Alto</string>
+    <string name="color_contrast_medium_contrast">Médio</string>
+    <string name="color_contrast_not_available_message_text">O contraste de cor da aplicação só pode ser ajustado quando a cor dinâmica está desativada.\n\nQuando a cor dinâmica está ativada, o contraste segue sempre que possível as definições do sistema.</string>
+    <string name="color_contrast_not_available_message_title">Contraste de cor</string>
+    <string name="color_contrast_picker_title">Escolher contraste</string>
+    <string name="color_contrast_standard_contrast">Normal</string>
+    <string name="color_contrast_system_contrast">Sistema</string>
+</resources>

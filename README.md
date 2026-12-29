@@ -76,7 +76,7 @@ This project is built using modern Android development practices and libraries:
     * Customize theme (Light/Dark/System)
     * Enable/disable dynamic color
     * Adjust color contrast
-    * Change language (English, Spanish and Galician)
+    * Change language (English, Spanish, Galician, Portuguese, French, German and Italian)
     * Select measurement system (Metric/Imperial).
 * **Modern UI:**
     * Dynamic Theming (Material You).

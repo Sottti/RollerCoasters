@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="color_contrast_color_headline">Contrasto dei colori</string>
+    <string name="color_contrast_color_supporting">Quanto risalta il contenuto.</string>
+    <string name="color_contrast_high_contrast">Alto</string>
+    <string name="color_contrast_medium_contrast">Medio</string>
+    <string name="color_contrast_not_available_message_text">Il contrasto dei colori dell’app si può regolare solo quando i colori dinamici sono disattivati.\n\nQuando sono attivati, il contrasto segue sempre, se possibile, le impostazioni del sistema.</string>
+    <string name="color_contrast_not_available_message_title">Contrasto dei colori</string>
+    <string name="color_contrast_picker_title">Scegli il contrasto</string>
+    <string name="color_contrast_standard_contrast">Standard</string>
+    <string name="color_contrast_system_contrast">Sistema</string>
+</resources>

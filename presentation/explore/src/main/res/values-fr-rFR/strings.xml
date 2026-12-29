@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chip_label_sort_by">Trier par</string>
+    <string name="chip_label_sort_by_alphabetical">Ordre alphabétique</string>
+    <string name="chip_label_sort_by_drop">Chute</string>
+    <string name="chip_label_sort_by_g_force">Force G</string>
+    <string name="chip_label_sort_by_height">Hauteur</string>
+    <string name="chip_label_sort_by_inversions">Inversions</string>
+    <string name="chip_label_sort_by_length">Longueur</string>
+    <string name="chip_label_sort_by_max_vertical">Inclinaison maximale</string>
+    <string name="chip_label_sort_by_speed">Vitesse</string>
+    <string name="chip_label_type">Type</string>
+    <string name="chip_label_type_all">Toutes</string>
+    <string name="chip_label_type_steel">Acier</string>
+    <string name="chip_label_type_wood">Bois</string>
+    <string name="pagination_error">Impossible de charger d’autres montagnes russes.</string>
+    <string name="pagination_error_retry">Réessayer</string>
+    <string name="roller_coaster_ranking">N° %1$d</string>
+</resources>

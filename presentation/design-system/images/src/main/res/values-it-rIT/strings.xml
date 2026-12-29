@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="description_image_aggressive_inline">Immagine di una persona che pratica pattinaggio aggressive inline</string>
+    <string name="description_image_android_dev_summit_credentials">Immagine di un pass dell’Android Dev Summit con il nome del partecipante Pablo Costa</string>
+    <string name="description_image_architecture">Diagramma di un’architettura canonica di un’app Android</string>
+    <string name="description_image_big_ben_clock_tower">Immagine della torre dell’orologio del Big Ben</string>
+    <string name="description_image_bodyboard">Immagine di un padre e del figlio su una spiaggia, mentre entrano in acqua con un bodyboard.</string>
+    <string name="description_image_cies_islands">Immagine delle isole Cíes</string>
+    <string name="description_image_design_systems">Immagine che mostra i token di un design system</string>
+    <string name="description_image_guitar">Immagine di qualcuno che suona la chitarra</string>
+    <string name="description_image_logo_jetpack_compose">Logo di Jetpack Compose</string>
+    <string name="description_image_madrid">Immagine di Madrid</string>
+    <string name="description_image_map">Immagine di una mappa</string>
+    <string name="description_image_material_design">Immagine che illustra Material Design</string>
+    <string name="description_image_profile_picture_2026">Immagine del profilo</string>
+    <string name="description_image_taj_mahal">Immagine di qualcuno davanti al Taj Mahal</string>
+    <string name="description_image_valença_do_minho">Immagine di Valença do Minho</string>
+</resources>

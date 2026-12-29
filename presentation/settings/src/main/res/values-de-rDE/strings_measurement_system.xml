@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="measurement_system_headline">Maßsystem</string>
+    <string name="measurement_system_imperial_united_kingdom">Imperial (UK)</string>
+    <string name="measurement_system_imperial_united_states">Imperial (USA)</string>
+    <string name="measurement_system_metric">Metrisch</string>
+    <string name="measurement_system_picker_title">Maßsystem auswählen</string>
+    <string name="measurement_system_supporting">Metrisch, imperial oder System.</string>
+    <string name="measurement_system_system">System</string>
+</resources>

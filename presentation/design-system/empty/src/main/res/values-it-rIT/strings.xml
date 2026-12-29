@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="empty_primary_text_default">Niente montagne russe in vista</string>
+    <string name="empty_secondary_text_default">Riposati e preparati per il prossimo giro</string>
+</resources>

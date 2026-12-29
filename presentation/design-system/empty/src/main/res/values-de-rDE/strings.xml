@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="empty_primary_text_default">Keine Achterbahn in Sicht</string>
+    <string name="empty_secondary_text_default">Ruhen Sie sich aus und machen Sie sich bereit für die nächste Fahrt</string>
+</resources>

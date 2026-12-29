@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="chip_label_sort_by">Ordear por</string>
+    <string name="chip_label_sort_by">Ordenar por</string>
     <string name="chip_label_sort_by_alphabetical">Alfabeticamente</string>
     <string name="chip_label_sort_by_drop">Caída</string>
     <string name="chip_label_sort_by_g_force">Forza G</string>
     <string name="chip_label_sort_by_height">Altura</string>
-    <string name="chip_label_sort_by_inversions">Inversions</string>
+    <string name="chip_label_sort_by_inversions">Inversións</string>
     <string name="chip_label_sort_by_length">Lonxitude</string>
     <string name="chip_label_sort_by_max_vertical">Máxima vertical</string>
     <string name="chip_label_sort_by_speed">Velocidade</string>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chip_label_sort_by">Sortieren nach</string>
+    <string name="chip_label_sort_by_alphabetical">Alphabetisch</string>
+    <string name="chip_label_sort_by_drop">Fallhöhe</string>
+    <string name="chip_label_sort_by_g_force">G-Kraft</string>
+    <string name="chip_label_sort_by_height">Höhe</string>
+    <string name="chip_label_sort_by_inversions">Inversionen</string>
+    <string name="chip_label_sort_by_length">Länge</string>
+    <string name="chip_label_sort_by_max_vertical">Maximale Neigung</string>
+    <string name="chip_label_sort_by_speed">Geschwindigkeit</string>
+    <string name="chip_label_type">Typ</string>
+    <string name="chip_label_type_all">Alle</string>
+    <string name="chip_label_type_steel">Stahl</string>
+    <string name="chip_label_type_wood">Holz</string>
+    <string name="pagination_error">Es konnten keine weiteren Achterbahnen geladen werden.</string>
+    <string name="pagination_error_retry">Erneut versuchen</string>
+    <string name="roller_coaster_ranking">Platz %1$d</string>
+</resources>

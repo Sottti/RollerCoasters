@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="identity_former_names">Nomi precedenti</string>
+    <string name="identity_header">Identità</string>
+    <string name="identity_name">Nome</string>
+    <string name="location_city">Città</string>
+    <string name="location_country">Paese</string>
+    <string name="location_header">Posizione</string>
+    <string name="location_park">Parco</string>
+    <string name="location_relocations">Trasferimenti</string>
+    <string name="ride_drop">Discesa</string>
+    <string name="ride_duration">Durata</string>
+    <string name="ride_g_force">Forza G</string>
+    <string name="ride_header">Percorso</string>
+    <string name="ride_height">Altezza</string>
+    <string name="ride_inversions">Inversioni</string>
+    <string name="ride_length">Lunghezza</string>
+    <string name="ride_max_vertical">Inclinazione massima</string>
+    <string name="ride_speed">Velocità</string>
+    <string name="status_closed_date">Data di chiusura</string>
+    <string name="status_current">Stato attuale</string>
+    <string name="status_former">Stato precedente</string>
+    <string name="status_header">Stato</string>
+    <string name="status_opened_date">Data di apertura</string>
+</resources>

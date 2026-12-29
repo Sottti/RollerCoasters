@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_headline">Thème</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_picker_title">Choisir le thème</string>
+    <string name="theme_supporting">Clair, sombre ou système.</string>
+    <string name="theme_system">Système</string>
+</resources>

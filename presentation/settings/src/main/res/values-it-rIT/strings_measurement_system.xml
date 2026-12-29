@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="measurement_system_headline">Sistema di misura</string>
+    <string name="measurement_system_imperial_united_kingdom">Imperiale (Regno Unito)</string>
+    <string name="measurement_system_imperial_united_states">Imperiale (USA)</string>
+    <string name="measurement_system_metric">Metrico</string>
+    <string name="measurement_system_picker_title">Scegli il sistema di misura</string>
+    <string name="measurement_system_supporting">Metrico, imperiale o sistema.</string>
+    <string name="measurement_system_system">Sistema</string>
+</resources>

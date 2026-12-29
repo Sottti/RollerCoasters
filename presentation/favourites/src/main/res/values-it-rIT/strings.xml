@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="top_bar_title">Preferiti</string>
+    <string name="pagination_error">Non è stato possibile caricare altri preferiti.</string>
+    <string name="pagination_error_retry">Riprova</string>
+</resources>

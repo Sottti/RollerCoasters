@@ -46,6 +46,13 @@ internal class SettingsAppLanguageReducerTest {
     }
 
     @Test
+    fun `app language picker offers every language`() {
+        val result = loadedState().showAppLanguagePicker(AppLanguage.System)
+        val languages = result.appLanguage.picker?.appLanguages?.map { it.toDomain() }
+        assertThat(languages).containsExactlyElementsIn(AppLanguage.entries)
+    }
+
+    @Test
     fun `hides app language picker`() {
         val state = loadedState().showAppLanguagePicker(AppLanguage.EnglishGb)
         val result = state.hideAppLanguagePicker()

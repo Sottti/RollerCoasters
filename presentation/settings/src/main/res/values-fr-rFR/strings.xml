@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_confirm">Confirmer</string>
+    <string name="picker_dismiss">Fermer</string>
+    <string name="title">Paramètres</string>
+</resources>

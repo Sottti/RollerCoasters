@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language_english_gb">Englisch (UK)</string>
+    <string name="language_french">Französisch</string>
+    <string name="language_galician">Galicisch</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_headline">Sprache</string>
+    <string name="language_italian">Italienisch</string>
+    <string name="language_picker_title">Sprache auswählen</string>
+    <string name="language_portuguese_portugal">Portugiesisch (Portugal)</string>
+    <string name="language_spanish_spain">Spanisch (Spanien)</string>
+    <string name="language_supporting">Die Sprache der App.</string>
+    <string name="language_system">System</string>
+</resources>

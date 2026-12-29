@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="picker_confirm">Bestätigen</string>
+    <string name="picker_dismiss">Schließen</string>
+    <string name="title">Einstellungen</string>
+</resources>

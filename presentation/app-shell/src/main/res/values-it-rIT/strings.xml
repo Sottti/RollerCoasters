@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="navigation_bar_item_label_about_me">Su di me</string>
+    <string name="navigation_bar_item_label_explore">Esplora</string>
+    <string name="navigation_bar_item_label_favourites">Preferiti</string>
+    <string name="navigation_bar_item_label_search">Cerca</string>
+</resources>
